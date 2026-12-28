@@ -5,8 +5,8 @@ go 1.26.0
 require (
 	github.com/Masterminds/semver/v3 v3.5.0
 	github.com/go-git/go-git/v5 v5.19.5
-	github.com/kazhuravlev/optional v0.7.0
-	github.com/urfave/cli/v3 v3.16.0
+	github.com/kazhuravlev/optional v0.8.0
+	github.com/urfave/cli/v3 v3.16.3
 )
 
 require (
